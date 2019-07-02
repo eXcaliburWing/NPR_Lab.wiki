@@ -1,1 +1,1 @@
-主目录
+[主目录](https://github.com/eXcaliburWing/NPR_Lab/wiki)
